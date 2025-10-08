@@ -23,6 +23,9 @@ public:
 private slots:
     void on_backButton_clicked();
     void updateTimer();
+    void on_pausePlayButton_clicked();
+
+    void on_resetStartButton_clicked();
 
 protected:
     void showEvent(QShowEvent* event) override;
@@ -33,6 +36,9 @@ private:
     int hours;
     int minutes;
     int seconds;
+    int orig_hours;
+    int orig_minutes;
+    int orig_seconds;
 };
 
 #endif // TIMERWINDOW_H
